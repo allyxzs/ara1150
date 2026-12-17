@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<rect width="256" height="256" rx="56" fill="#14231a"/>
+<polygon points="128,34 226,116 30,116" fill="#bc6c25"/>
+<rect x="176" y="52" width="24" height="46" rx="5" fill="#8a4b16"/>
+<rect x="56" y="116" width="144" height="96" rx="10" fill="#2f5d3a" stroke="#f5b04c" stroke-width="3"/>
+<rect x="72" y="136" width="34" height="34" rx="8" fill="#f5b04c"/>
+<rect x="150" y="136" width="34" height="34" rx="8" fill="#f5b04c"/>
+<path d="M112 212 v-44 a16 16 0 0 1 32 0 v44 z" fill="#7a4416" stroke="#f5b04c" stroke-width="3"/>
+<text x="128" y="242" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#fdf6e9">ARA 1150</text>
+</svg>
