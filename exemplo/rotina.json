@@ -1,0 +1,67 @@
+{
+  "name": "Dona Lúcia (fictional)",
+  "wake": "07:00",
+  "sleep": "22:00",
+  "items": [
+    {
+      "time": "07:00",
+      "title": "Wake up, open the curtains",
+      "category": "wake"
+    },
+    {
+      "time": "07:30",
+      "title": "Breakfast and morning medication reminder (as prescribed)",
+      "category": "meal"
+    },
+    {
+      "time": "08:15",
+      "title": "Morning hygiene and get dressed",
+      "category": "hygiene"
+    },
+    {
+      "time": "09:30",
+      "title": "Gentle walk in the garden, as tolerated",
+      "category": "activity"
+    },
+    {
+      "time": "11:00",
+      "title": "Call a family member or friend",
+      "category": "social"
+    },
+    {
+      "time": "12:30",
+      "title": "Lunch",
+      "category": "meal"
+    },
+    {
+      "time": "14:00",
+      "title": "Rest / nap",
+      "category": "rest"
+    },
+    {
+      "time": "16:00",
+      "title": "Afternoon tea and a glass of water",
+      "category": "meal"
+    },
+    {
+      "time": "17:30",
+      "title": "Light stretching or chair exercises, as tolerated",
+      "category": "activity"
+    },
+    {
+      "time": "19:00",
+      "title": "Dinner and evening medication reminder (as prescribed)",
+      "category": "meal"
+    },
+    {
+      "time": "20:30",
+      "title": "Favorite TV program / music",
+      "category": "social"
+    },
+    {
+      "time": "21:30",
+      "title": "Evening hygiene, prepare for bed",
+      "category": "hygiene"
+    }
+  ]
+}
